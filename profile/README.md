@@ -1,33 +1,37 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kagan-sh/kagan/main/assets/brand/kagan-app-icon.svg" width="96" alt="kagan" />
+  <img src="https://raw.githubusercontent.com/kagan-sh/kagan/main/assets/brand/kagan-app-icon.svg" width="88" alt="kagan" />
 </p>
 
-<h3 align="center">kagan</h3>
+<h3 align="center">kagan.sh</h3>
 
-<p align="center">A desktop app for coding with agents.</p>
+<p align="center">Native, local-first developer tools for coding with AI agents. No account. No telemetry.</p>
 
 <p align="center">
-  <a href="https://github.com/kagan-sh/kagan">Repo</a> · <a href="https://docs.kagan.sh">Docs</a> · <a href="https://kagan.sh">kagan.sh</a>
+  <a href="https://kagan.sh">kagan.sh</a> ·
+  <a href="https://docs.kagan.sh">Docs</a> ·
+  <a href="https://vocodr.app">Vocodr</a> ·
+  <a href="https://www.youtube.com/@kagan_sh">YouTube</a> ·
+  <a href="https://github.com/kagan-sh/kagan/discussions">Discussions</a>
 </p>
 
 ---
 
-Each thread is a real terminal running the agent you already use, such as Claude Code or Codex, in its own folder or git worktree. Review what changed, answer the questions agents ask, and extend kagan with plugins. Early (0.1.0): tested on macOS, Linux and Windows.
+### Projects
 
-### Install
+| Project | What it is | Platforms | License |
+|---|---|---|---|
+| **[kagan](https://github.com/kagan-sh/kagan)** | Native Rust + GPUI agentic IDE you extend by asking — run 14 coding agents in isolated git worktrees with diff review and human-approved plugins | macOS, Windows, Linux | Apache 2.0 |
+| **[plugins](https://github.com/kagan-sh/plugins)** | Official plugins for Kagan (`kanban`, `canvas`, `vscodium`, `acp-registry`, `auto-name`) | Cross-platform | MIT |
+| **[vocodr](https://github.com/kagan-sh/vocodr)** | 100% local two-way voice, Call Mode, and **Talk and Draw** for Claude Code, Codex, Cursor, Kagan, and any terminal agent | macOS 26+ (Apple Silicon) | Apache 2.0 |
+| **[gpui-fast](https://github.com/kagan-sh/gpui-fast)** | Fork of `longbridge/gpui-fast` powering Kagan's retained-mode GPU rendering and offscreen capture | macOS, Windows, Linux | Apache 2.0 |
 
-Download the signed app from [Releases](https://github.com/kagan-sh/kagan/releases), or on a Mac:
+### Install via Homebrew (macOS)
 
+```bash
+brew tap kagan-sh/tap
+brew trust --tap kagan-sh/tap
+brew install --cask kagan-sh/tap/kagan    # Kagan IDE
+brew install --cask kagan-sh/tap/vocodr   # Vocodr voice app
 ```
-brew install --cask kagan-sh/tap/kagan
-```
 
-### Links
-
-| | |
-|---|---|
-| **Docs** | [docs.kagan.sh](https://docs.kagan.sh) |
-| **Repo** | [kagan-sh/kagan](https://github.com/kagan-sh/kagan) |
-| **Homebrew tap** | [kagan-sh/homebrew-tap](https://github.com/kagan-sh/homebrew-tap) |
-
-kagan is free and open source under the [MIT License](https://github.com/kagan-sh/kagan/blob/main/LICENSE). Issues and pull requests are welcome.
+Or download signed installers for macOS, Windows, and Linux from [kagan releases](https://github.com/kagan-sh/kagan/releases) and [vocodr releases](https://github.com/kagan-sh/vocodr/releases).
